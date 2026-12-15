@@ -1,8 +1,8 @@
 ## Ronik Dedhia
 
-**Software Development Engineer 2 at FatakPay** · Backend & AI · Mumbai, India
+**Software Development Engineer 2 at FatakPay** · AI Agents, Backend & Lending Systems · Mumbai, India
 
-I design and scale regulated fintech systems in Python and Node.js: insurance platforms, loan origination, credit decisioning and fraud controls. Outside work I build LLM agents, RAG pipelines and a self-hosted quantitative trading platform.
+Backend and AI engineer with 2+ years in regulated lending and insurance fintech: insurance platforms, loan origination, credit decisioning and fraud controls. Outside work I build LLM agents, RAG pipelines and a self-hosted quantitative trading platform.
 
 [Portfolio](https://dev-portfolio-ronik.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ronik-dedhia/) · [Medium](https://medium.com/@ronikdedhia) · [Email](mailto:ronikdedhia@gmail.com)
 
@@ -11,12 +11,16 @@ I design and scale regulated fintech systems in Python and Node.js: insurance pl
 ### Experience
 
 **FatakPay** · Software Development Engineer 2 · Sep 2026 – present
-- Architected the multi-tenant FatakSecure insurance engine (FastAPI, PostgreSQL): 10+ insurance products behind one API layer, serving 20,000+ quotes a day.
-- Re-platformed motor insurance onto GraphFlow, a Go-based graph workflow engine orchestrating 10 insurers. Onboarding a new insurer fell from 1 month to 3 days, and quote-to-issuance latency by 75%.
+- Architected the multi-tenant FatakSecure insurance engine (FastAPI, PostgreSQL row-level security): 10+ insurance products behind one API, serving 20,000+ quotes a day at 99.9% uptime.
+- Integrated 6 motor insurers end to end and cut HTTP 5xx errors from 2.1% to 0.4%.
+- Designed GraphFlow, a Go graph-workflow engine running motor journeys as retryable stages. Insurer onboarding fell from 1 month to 3 days.
+- Built an Agent Panel for 600 sales agents, driving 30,000 motor policies a month.
 
 **FlexiLoans** · Software Development Engineer 1 · Jul 2024 – Sep 2026
-- Owned the pre-approval credit-decision stage of the loan origination system and onboarded 3 co-lending partners.
-- Fraud review that cut fraudulent approvals by 65%; bank statement analysis processing 5L+ statements a month with 45% faster turnaround. Star Performer Award.
+- Owned the pre-approval credit-decision stage of the loan origination system, making 10,000 decisions a day, and onboarded 3 co-lending partners.
+- Built fraud review and OCR-based KYC, cutting fraudulent approvals by 65% and manual review by 80%.
+- Re-engineered bank statement analysis to process 5L+ statements a month with 45% faster turnaround.
+- Led a microservices consolidation that cut AWS and MongoDB costs by 20%. Star Performer Award.
 
 ---
 
@@ -24,8 +28,8 @@ I design and scale regulated fintech systems in Python and Node.js: insurance pl
 
 | Project | What it does | Stack | Links |
 |---------|--------------|-------|-------|
-| **TickTrade** | 24/7 quantitative trading platform for NSE and crypto running 12 strategy books. A weekly walk-forward backtest decides which strategies earn live trade calls; 5 of 12 failed out of sample and stay paper-only. | Python, Nuvama API, Oracle Cloud | [Results](https://ticktrade-results.vercel.app/) |
-| **EarningsLens** | RAG over NSE earnings-call transcripts with cited answers, sentiment drift, red-flag detection and quarter-over-quarter diffs | TypeScript, Next.js, Express, Qdrant, Groq | [Demo](https://earnings-lens.vercel.app/) · [Code](https://github.com/ronikdedhia/EarningsLens) |
+| **TickTrade** | 24/7 quantitative trading platform for NSE and crypto running 12 strategy books. Weekly walk-forward backtests with a deflated-Sharpe gate decide which strategies earn live trade calls; 5 of 12 failed out of sample and stay paper-only. 1,000+ tests. | Python, Nuvama API, Oracle Cloud | [Results](https://ticktrade-results.vercel.app/) |
+| **EarningsLens** | RAG over NSE earnings-call transcripts with cited answers (92% top-5 retrieval, 95% faithfulness), sentiment drift, red-flag detection and quarter-over-quarter diffs | TypeScript, Next.js, Express, Qdrant, Groq | [Demo](https://earnings-lens.vercel.app/) · [Code](https://github.com/ronikdedhia/EarningsLens) |
 | **Nexus** | Workplace AI agent that picks from 11 tools: policy RAG with citations, ticketing, leave, org chart, reports. Slack integration and SLA escalation | Python, FastAPI, LangChain, Qdrant | [Demo](https://nexus-ten-murex.vercel.app/) · [Code](https://github.com/ronikdedhia/Nexus) |
 | **Daily Bytes** | AI news platform on a LangGraph pipeline of retryable steps: summaries, sentiment, entities, bias scores, Telegram bot | TypeScript, Express, LangGraph, Groq | [Demo](https://daily-bytes-ten.vercel.app/) · [Code](https://github.com/ronikdedhia/DailyBytes) |
 | **RestoPulse** | Restaurant review analytics: scheduled Google Maps and Zomato scraping on BullMQ workers, sentiment scoring, fake-review detection, week-over-week trends | TypeScript, Express, BullMQ, Redis | [Demo](https://resto-pulse-frontend.vercel.app/) · [Code](https://github.com/ronikdedhia/RestoPulse) |
@@ -34,15 +38,18 @@ I design and scale regulated fintech systems in Python and Node.js: insurance pl
 
 ### Tech
 
-- **Backend:** Python (FastAPI, Django), Go, Node.js (NestJS, Express), TypeScript, microservices
+- **Backend:** Python (FastAPI, Django, Celery), Go, Node.js (NestJS, Express), TypeScript, Kafka, RabbitMQ, Temporal
 - **Databases:** PostgreSQL, MongoDB, Redis, SQLite, Qdrant, pgvector
-- **AI / LLM:** LangChain, LangGraph, RAG, agents and tool-calling, Groq, HuggingFace, Pydantic
-- **Cloud & DevOps:** AWS (Lambda, EC2, S3, SQS, SNS, Bedrock), Docker, GitHub Actions, Jenkins, Datadog
+- **AI / LLM:** Agents and tool calling, LangGraph, LangChain, RAG, structured outputs (Pydantic), AWS Bedrock, Groq
+- **Lending:** Loan origination, credit decisioning, EMI/APR calculation, CIBIL bureau, bank statement analysis, fraud and KYC
+- **Cloud & DevOps:** AWS (Lambda, EC2, S3, SQS, SNS, RDS), GCP, Docker, GitHub Actions, Datadog, Linux
 - **Frontend:** React, Next.js, Angular
 
 ---
 
-### Research
+### Education & Research
+
+- **B.Tech, Information Technology (Hons.)** · D. J. Sanghvi College of Engineering · CGPA 9.26/10 · 2024
 
 - **[Individualized Guidance in Yoga Practice: A Comparative Analysis of Technology Solutions](https://ieeexplore.ieee.org/document/10739307)** · IEEE, 2024
 - **[American Sign Language Recognition and Generation: A CNN-based Approach](https://ijsrcseit.com/home/issue/view/article.php?id=CSEIT23902103)** · IJSRCSEIT, 2023
