@@ -58,11 +58,11 @@ Backend and AI engineer with 2+ years in regulated lending and insurance fintech
 
 ### Recent Writing
 
-<!-- BLOG-POST-LIST:START -->- [A Pydantic Default Value Silently Shared State Across 10,000 Requests](https://medium.com/codetodeploy/a-pydantic-default-value-silently-shared-state-across-10-000-requests-a1eb99b9eb54?source=rss-81ef066f0042------2)
+<!-- BLOG-POST-LIST:START -->- [The FastAPI Bug That Was Silently Blocking Every Request For 3 Seconds](https://blog.stackademic.com/the-fastapi-bug-that-was-silently-blocking-every-request-for-3-seconds-71e51b64266e?source=rss-81ef066f0042------2)
+- [I Got Promoted to Senior Not by Writing Better Code, But by Deleting the Most Code on the Team.](https://blog.stackademic.com/i-got-promoted-to-senior-not-by-writing-better-code-but-by-deleting-the-most-code-on-the-team-931851e71faf?source=rss-81ef066f0042------2)
+- [A Pydantic Default Value Silently Shared State Across 10,000 Requests](https://medium.com/codetodeploy/a-pydantic-default-value-silently-shared-state-across-10-000-requests-a1eb99b9eb54?source=rss-81ef066f0042------2)
 - [MCP Servers: The Missing Piece That Makes AI Agents Actually Useful in Real Workflows](https://javascript.plainenglish.io/mcp-servers-the-missing-piece-that-makes-ai-agents-actually-useful-in-real-workflows-9bdac450e36a?source=rss-81ef066f0042------2)
 - [Stop Calling It “Hallucination.” The Real Word Changes How You Build Around It.](https://javascript.plainenglish.io/stop-calling-it-hallucination-the-real-word-changes-how-you-build-around-it-c917a0e3765f?source=rss-81ef066f0042------2)
-- [The Django Signal That Silently Fired Twice and Sent Every Applicant Two Confirmation Emails](https://blog.stackademic.com/the-django-signal-that-silently-fired-twice-and-sent-every-applicant-two-confirmation-emails-5cd5e21d93e9?source=rss-81ef066f0042------2)
-- [I Paid $4,200 in AWS Surprises. Here’s the Cost Audit That Fixed It.](https://blog.stackademic.com/i-paid-4-200-in-aws-surprises-heres-the-cost-audit-that-fixed-it-2ae2e709e1c8?source=rss-81ef066f0042------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
