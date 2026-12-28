@@ -58,11 +58,11 @@ Backend and AI engineer with 2+ years in regulated lending and insurance fintech
 
 ### Recent Writing
 
-<!-- BLOG-POST-LIST:START -->- [The FastAPI Bug That Was Silently Blocking Every Request For 3 Seconds](https://blog.stackademic.com/the-fastapi-bug-that-was-silently-blocking-every-request-for-3-seconds-71e51b64266e?source=rss-81ef066f0042------2)
+<!-- BLOG-POST-LIST:START -->- [Django’s Default Session Backend Is Quietly the Most Expensive Line in Your Infrastructure Bill](https://medium.com/codex/djangos-default-session-backend-is-quietly-the-most-expensive-line-in-your-infrastructure-bill-c4b571019a67?source=rss-81ef066f0042------2)
+- [The FastAPI Bug That Was Silently Blocking Every Request For 3 Seconds](https://blog.stackademic.com/the-fastapi-bug-that-was-silently-blocking-every-request-for-3-seconds-71e51b64266e?source=rss-81ef066f0042------2)
 - [I Got Promoted to Senior Not by Writing Better Code, But by Deleting the Most Code on the Team.](https://blog.stackademic.com/i-got-promoted-to-senior-not-by-writing-better-code-but-by-deleting-the-most-code-on-the-team-931851e71faf?source=rss-81ef066f0042------2)
 - [A Pydantic Default Value Silently Shared State Across 10,000 Requests](https://medium.com/codetodeploy/a-pydantic-default-value-silently-shared-state-across-10-000-requests-a1eb99b9eb54?source=rss-81ef066f0042------2)
 - [MCP Servers: The Missing Piece That Makes AI Agents Actually Useful in Real Workflows](https://javascript.plainenglish.io/mcp-servers-the-missing-piece-that-makes-ai-agents-actually-useful-in-real-workflows-9bdac450e36a?source=rss-81ef066f0042------2)
-- [Stop Calling It “Hallucination.” The Real Word Changes How You Build Around It.](https://javascript.plainenglish.io/stop-calling-it-hallucination-the-real-word-changes-how-you-build-around-it-c917a0e3765f?source=rss-81ef066f0042------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
