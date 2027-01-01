@@ -58,11 +58,11 @@ Backend and AI engineer with 2+ years in regulated lending and insurance fintech
 
 ### Recent Writing
 
-<!-- BLOG-POST-LIST:START -->- [Our Redis Cache Returned Stale Loan Status for 90 Seconds After Every Approval](https://medium.com/codex/our-redis-cache-returned-stale-loan-status-for-90-seconds-after-every-approval-73ab9f90c7a2?source=rss-81ef066f0042------2)
+<!-- BLOG-POST-LIST:START -->- [Your LLM Prompts Are Probably Leaking PII.](https://medium.com/codex/your-llm-prompts-are-probably-leaking-pii-ac352258a775?source=rss-81ef066f0042------2)
+- [Our Redis Cache Returned Stale Loan Status for 90 Seconds After Every Approval](https://medium.com/codex/our-redis-cache-returned-stale-loan-status-for-90-seconds-after-every-approval-73ab9f90c7a2?source=rss-81ef066f0042------2)
 - [Our Embeddings Silently Went Stale and Search Results Got Worse for Three Months Before Anyone…](https://medium.com/codex/our-embeddings-silently-went-stale-and-search-results-got-worse-for-three-months-before-anyone-8e97fb9fd011?source=rss-81ef066f0042------2)
 - [Django’s Default Session Backend Is Quietly the Most Expensive Line in Your Infrastructure Bill](https://medium.com/codex/djangos-default-session-backend-is-quietly-the-most-expensive-line-in-your-infrastructure-bill-c4b571019a67?source=rss-81ef066f0042------2)
 - [The FastAPI Bug That Was Silently Blocking Every Request For 3 Seconds](https://blog.stackademic.com/the-fastapi-bug-that-was-silently-blocking-every-request-for-3-seconds-71e51b64266e?source=rss-81ef066f0042------2)
-- [I Got Promoted to Senior Not by Writing Better Code, But by Deleting the Most Code on the Team.](https://blog.stackademic.com/i-got-promoted-to-senior-not-by-writing-better-code-but-by-deleting-the-most-code-on-the-team-931851e71faf?source=rss-81ef066f0042------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
